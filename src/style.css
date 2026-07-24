@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-custom: #F8F9FA;
+  --color-text-navy: #1B263B;
+  --color-accent-coral: #E63946;
+  --color-slate-cool: #4A5568;
+}
